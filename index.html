@@ -10,7 +10,7 @@
     .dropdown {
       position: relative;
       display: inline-block;
-      margin-left: 120px; /* نفس مسافة باقي الروابط */
+      margin-left: 120px;
     }
     .dropdown-content {
       display: none;
@@ -194,7 +194,7 @@
       <img src="Imagess/thumbnail.png" alt="Thermalgrizzly Thermal Pastes Reviews">
       <a href="https://youtu.be/ZjKkWoNNhyQ" target="_blank">Thermalgrizzly Thermal pastes</a>
     </div>   
-    <div class="project-item">     
+    <div class="project-item">      
       <img src="Imagess/EPOMAKER 1 PHOTO.png" alt="Epomaker G84 HE Review">
       <a href="https://youtu.be/E60LOhMZIzU" target="_blank">Epomaker G84 HE</a>
     </div>    
@@ -256,14 +256,12 @@
     const modeToggle = document.getElementById('mode-toggle');
     const body = document.body;
 
-    // ضبط إيموجي الزرار بشكل صحيح بناءً على الوضع الحالي المخزن عند التحميل
     if (body.classList.contains('light-mode')) {
       modeToggle.textContent = '🌞';
     } else {
       modeToggle.textContent = '🌙';
     }
 
-    // تشغيل التبديل والحفظ الفوري بالاختيار الجديد
     modeToggle.addEventListener('click', () => {
       body.classList.toggle('light-mode');
       
@@ -276,8 +274,6 @@
       }
     });
   });
-
-  document.querySelectorAll("div").forEach((e) => e.onclick = () => { if (window.location.hash) window.location.hash = '' });
 </script>
 </body>
 </html>
