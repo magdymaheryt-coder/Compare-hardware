@@ -956,37 +956,42 @@ body.light-mode .header nav a.active::after {
 }
 .tool-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
   gap: 16px;
   margin-top: 16px;
 }
 .tool-image-slot {
-  min-height: 190px;
+  width: 100%;
+  min-height: 260px;
   border: 1px dashed rgba(0, 217, 255, 0.35);
   border-radius: 14px;
   overflow: hidden;
   background: rgba(0, 217, 255, 0.035);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  padding: 12px;
-  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+  padding: 16px;
+  align-items: stretch;
 }
 .tool-image-slot img {
   display: block;
   width: 100%;
-  height: 220px;
+  min-width: 0;
+  height: clamp(260px, 27vw, 380px);
   object-fit: contain;
   border-radius: 8px;
 }
 .single-tool-image {
-  grid-template-columns: minmax(0, 560px);
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
 }
 .single-tool-image .tool-image-slot {
-  min-height: 260px;
+  width: 100%;
+  min-height: 300px;
 }
 .single-tool-image .tool-image-slot img {
-  height: 240px;
+  height: clamp(280px, 30vw, 420px);
 }
 .video-wrap {
   position: relative;
@@ -1064,12 +1069,18 @@ body.light-mode .future-tool {
   .measurement-list,
   .tool-gallery,
   .future-tools { grid-template-columns: 1fr; }
+  .tool-gallery,
   .tool-image-slot {
+    width: 100%;
     grid-template-columns: 1fr;
+  }
+  .tool-image-slot {
     min-height: 160px;
   }
-  .tool-image-slot img {
-    height: 200px;
+  .tool-image-slot img,
+  .single-tool-image .tool-image-slot img {
+    width: 100%;
+    height: 240px;
     min-height: 0;
   }
 }
