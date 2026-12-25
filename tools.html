@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Custom tools and testing utilities by Compare Hardware.">
+  <title>Our Tools | Compare Hardware</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>
+    // Apply the saved theme before the page is displayed.
+    if (localStorage.getItem("theme") === "light") {
+      document.body.classList.add("light-mode");
+    }
+  </script>
+
+  <header class="header">
+    <div class="logo">
+      <img src="Imagess/channels4_profile.jpg" alt="Compare Hardware Logo">
+      <h1>Compare Hardware</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="tools.html" class="active">Our Tools</a>
+      <div class="dropdown">
+        <span class="dropbtn">Contact Us ▼</span>
+        <div class="dropdown-content">
+          <a href="https://wa.me/201120597102" target="_blank" rel="noopener noreferrer">
+            <img src="Imagess/pngimg.com - whatsapp_PNG6.png" alt="" width="20"> WhatsApp
+          </a>
+          <a href="mailto:magdyymaherr@gmail.com">
+            <img src="Imagess/542689.png" alt="" width="20"> Email
+          </a>
+          <a href="tel:+201120597102">
+            <img src="Imagess/phone-98.png" alt="" width="20"> Call
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <button id="mode-toggle" class="mode-btn" aria-label="Toggle light and dark mode">🌙</button>
+  </header>
+
+  <main class="tools-page">
+    <section class="tools-intro">
+      <span class="eyebrow">COMPARE HARDWARE LAB</span>
+      <h2>Our Tools</h2>
+      <p>Custom-built tools and testing utilities developed to make hardware testing more accurate, practical, and accessible.</p>
+    </section>
+
+    <section class="tool-card">
+      <div class="tool-heading">
+        <div>
+          <h3>Display Response Time & Pixel Transition Tester</h3>
+          <p>Monitor response-time, transition accuracy and overdrive analysis.</p>
+        </div>
+        <span class="tool-badge">AVAILABLE</span>
+      </div>
+
+      <p class="tool-description">
+        A custom measurement tool developed to analyze how a monitor transitions between different shades of gray.
+        Instead of testing only one transition, it measures transitions in <strong>20% brightness steps</strong>:
+        from near-black to 20% gray, between 20% and 40%, 40% and 60%, 60% and 80%, and finally 80% and 100%.
+        Each transition is also tested in the opposite direction, including the return from brighter shades all the way
+        back to near-black. This helps build a broader picture of the monitor's pixel response across its grayscale range.
+      </p>
+
+      <h4 class="tool-subtitle">What can it measure?</h4>
+      <ul class="measurement-list">
+        <li><strong>Grayscale transitions:</strong> response between every 20% gray level, in both directions.</li>
+        <li><strong>Overall display delay:</strong> helps evaluate the combined delay observed through the test, including input and pixel-response contributions.</li>
+        <li><strong>Pixel overshoot:</strong> detects when pixels go beyond the target brightness during a transition.</li>
+        <li><strong>Pixel undershoot:</strong> detects when pixels fall short of the target brightness before settling.</li>
+        <li><strong>Overdrive evaluation:</strong> compare overdrive modes to identify the most balanced setting.</li>
+        <li><strong>Visual transition quality:</strong> identify inaccurate or excessive transitions that may contribute to distracting visual artifacts.</li>
+      </ul>
+
+      <p class="tool-description">
+        By checking both the transition time and its accuracy, the tool helps determine whether a monitor's
+        <strong>Overdrive</strong> setting is actually improving pixel response or introducing too much overshoot
+        or undershoot. The goal is to find the best balance between fast transitions and clean image quality,
+        rather than choosing the fastest setting based on response time alone.
+      </p>
+
+      <h4 class="tool-subtitle">Tool photos</h4>
+      <div class="tool-gallery single-tool-image">
+        <!-- Replace this path with a photo of your display response-time tester. -->
+        <div class="tool-image-slot">
+          <img src="Imagess/response-tool.jpg" alt="Compare Hardware display response-time measurement tool">
+          <img src="Imagess/response test.png" alt="Response Time Measurment Using Our tool">
+          <img src="Imagess/overshoot lev 4.png" alt="Pixel Over/Under shoot Measurment Using Our tool">
+        </div>
+      </div>
+
+      <h4 class="tool-subtitle">Full video explanation</h4>
+      <p class="tool-description">Watch the complete video to see how the tool works and how the measurements are performed.</p>
+      <div class="video-wrap">
+        <!-- Replace VIDEO_ID with the ID of your YouTube video. -->
+        <iframe
+          src="https://www.youtube.com/embed/08JfCArVLAI"
+          title="Display Response Time Tester — Full Explanation"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="tool-card">
+      <div class="tool-heading">
+        <div>
+          <h3>Infrared Thermometer — TOTAL THIT0155028</h3>
+          <p>Non-contact temperature measurements for hardware testing.</p>
+        </div>
+        <span class="tool-badge">IN USE</span>
+      </div>
+
+      <p class="tool-description">
+        An infrared thermometer from <strong>TOTAL</strong>, used to measure the temperature of RAM modules
+        during hardware reviews. It is especially useful when testing CPU coolers: by checking RAM temperatures
+        during the test, I can observe whether a cooler's airflow and overall design have an effect on the
+        temperature around the memory modules.
+      </p>
+
+      <h4 class="tool-subtitle">How I use it</h4>
+      <ul class="measurement-list">
+        <li><strong>RAM temperature:</strong> take non-contact temperature readings from the memory modules.</li>
+        <li><strong>Cooler reviews:</strong> compare RAM temperatures to evaluate the cooler's effect on the surrounding area.</li>
+      </ul>
+
+      <h4 class="tool-subtitle">Tool photo</h4>
+      <div class="tool-gallery single-tool-image">
+        <!-- Replace this path with a photo of your TOTAL infrared thermometer. -->
+        <div class="tool-image-slot">
+          <img src="Imagess/total-ir-thermometer.jpg" alt="TOTAL infrared thermometer model THIT0155028">
+        </div>
+      </div>
+    </section>
+
+    <section class="tool-card">
+      <div class="tool-heading">
+        <div>
+          <h3>Sound Level Meter — CROWN CT44097</h3>
+          <p>Measuring noise levels in hardware and audio reviews.</p>
+        </div>
+        <span class="tool-badge">IN USE</span>
+      </div>
+
+      <p class="tool-description">
+        A sound level meter from <strong>CROWN</strong>, used to measure noise levels in hardware reviews
+        and audio products. For PC components, it helps measure the noise produced by fans, PC cases and
+        power supplies. When reviewing speakers, I also use it to measure their sound level and get a more
+        objective reference for whether the output is relatively low, balanced or excessively loud.
+      </p>
+
+      <h4 class="tool-subtitle">What I measure with it</h4>
+      <ul class="measurement-list">
+        <li><strong>Cooling fans:</strong> measure fan noise during operation and testing.</li>
+        <li><strong>PC cases:</strong> evaluate the noise level produced by the case and its airflow setup.</li>
+        <li><strong>Power supplies:</strong> measure noise during PSU reviews.</li>
+        <li><strong>Headphones & Gaming Headsets:</strong> measure sound levels to evaluate their loudness during reviews.</li>
+      </ul>
+
+      <h4 class="tool-subtitle">Tool photo</h4>
+      <div class="tool-gallery single-tool-image">
+        <!-- Replace this path with a photo of your CROWN sound level meter. -->
+        <div class="tool-image-slot">
+          <img src="Imagess/crown-sound-level-meter.jpg" alt="CROWN sound level meter model CT44097">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Compare Hardware All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const modeToggle = document.getElementById("mode-toggle");
+      const body = document.body;
+
+      modeToggle.textContent = body.classList.contains("light-mode") ? "🌞" : "🌙";
+
+      modeToggle.addEventListener("click", () => {
+        body.classList.toggle("light-mode");
+        const isLight = body.classList.contains("light-mode");
+        modeToggle.textContent = isLight ? "🌞" : "🌙";
+        localStorage.setItem("theme", isLight ? "light" : "dark");
+      });
+    });
+  </script>
+</body>
+</html>
